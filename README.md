@@ -1,5 +1,5 @@
 # JohnnyD01-Facial-Recognition-Contributions
-# My Contributions to Facial Expression Recognition Model
+## My Contributions to Facial Expression Recognition Model
 
 I collaborated on an applied data science project focused on improving the accuracy of facial expression recognition in unbalanced datasets. My contributions included providing critical feedback and critiques to enhance the model's performance, as acknowledged in the original repository by Joshua Brewington.
 
